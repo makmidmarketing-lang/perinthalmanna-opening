@@ -1,1 +1,0 @@
-# perinthalmanna-opening
