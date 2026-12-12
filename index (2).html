@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="ml">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grand Inauguration | MAKMiD Beauty Store - Perinthalmanna</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        body {
+            background-color: #FDF8F4;
+            color: #3A1F2D;
+            min-height: 100vh;
+            padding: 24px 16px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .wrapper {
+            max-width: 720px;
+            width: 100%;
+            background: #ffffff;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 14px 36px rgba(58, 31, 45, 0.1);
+            border: 1px solid rgba(58, 31, 45, 0.12);
+        }
+        .hero-header {
+            background: linear-gradient(135deg, #3A1F2D, #5d3248);
+            color: #FDF8F4;
+            padding: 28px 20px;
+            text-align: center;
+        }
+        .brand-tag {
+            display: inline-block;
+            background: rgba(253, 248, 244, 0.15);
+            padding: 6px 16px;
+            border-radius: 50px;
+            font-size: 12px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            margin-bottom: 10px;
+        }
+        .hero-header h1 {
+            font-size: 2rem;
+            margin-bottom: 6px;
+        }
+        .hero-header p {
+            font-size: 1.05rem;
+            opacity: 0.95;
+        }
+        .poster-section {
+            padding: 24px;
+            background-color: #FDF8F4;
+            text-align: center;
+        }
+        .poster-section img {
+            width: 100%;
+            max-width: 460px;
+            height: auto;
+            border-radius: 14px;
+            box-shadow: 0 8px 24px rgba(58, 31, 45, 0.14);
+        }
+        .video-section {
+            padding: 24px 24px 0;
+            background-color: #FDF8F4;
+            text-align: center;
+        }
+        .video-section video {
+            width: 100%;
+            max-width: 340px;
+            height: auto;
+            border-radius: 14px;
+            background: #3A1F2D;
+            box-shadow: 0 8px 24px rgba(58, 31, 45, 0.14);
+        }
+        .content-section {
+            padding: 28px 24px;
+            text-align: center;
+        }
+        .guest-banner {
+            background-color: #FDF8F4;
+            border: 1px solid rgba(58, 31, 45, 0.15);
+            border-left: 5px solid #3A1F2D;
+            border-radius: 12px;
+            padding: 18px;
+            margin-bottom: 24px;
+            text-align: left;
+        }
+        .guest-banner h2 {
+            font-size: 1.25rem;
+            margin-bottom: 6px;
+            color: #3A1F2D;
+        }
+        .guest-banner p {
+            font-size: 0.98rem;
+            color: #5a3c4b;
+            margin: 4px 0;
+        }
+        .countdown-title {
+            font-size: 1rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 12px;
+            color: #3A1F2D;
+        }
+        .countdown {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 10px;
+            margin-bottom: 28px;
+        }
+        .time-box {
+            background-color: #3A1F2D;
+            color: #FDF8F4;
+            padding: 14px 8px;
+            border-radius: 12px;
+        }
+        .time-box span {
+            display: block;
+            font-size: 1.6rem;
+            font-weight: 700;
+        }
+        .time-box small {
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            opacity: 0.85;
+            letter-spacing: 0.8px;
+        }
+        .btn-group {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            justify-content: center;
+        }
+        .btn {
+            display: inline-block;
+            text-decoration: none;
+            padding: 14px 24px;
+            border-radius: 10px;
+            font-weight: 600;
+            font-size: 0.98rem;
+            transition: transform 0.2s ease, opacity 0.2s ease;
+        }
+        .btn:hover {
+            transform: translateY(-2px);
+            opacity: 0.92;
+        }
+        .btn-primary {
+            background-color: #3A1F2D;
+            color: #FDF8F4;
+        }
+        .btn-secondary {
+            background-color: #FDF8F4;
+            color: #3A1F2D;
+            border: 1.5px solid #3A1F2D;
+        }
+        .footer {
+            background-color: #FDF8F4;
+            padding: 16px;
+            text-align: center;
+            font-size: 0.85rem;
+            color: #7c5e6d;
+            border-top: 1px solid rgba(58, 31, 45, 0.08);
+        }
+        @media (max-width: 480px) {
+            .hero-header h1 {
+                font-size: 1.6rem;
+            }
+            .time-box span {
+                font-size: 1.25rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="wrapper">
+        <div class="hero-header">
+            <span class="brand-tag">MAKMiD Beauty Store</span>
+            <h1>എത്തി! പെരിന്തൽമണ്ണയിൽ!</h1>
+            <p>Grand Inauguration • December 19 • 11:30 AM</p>
+        </div>
+
+        <div class="video-section">
+            <video controls playsinline preload="metadata" src="perinthalmanna.mp4#t=0.1">
+                Your browser does not support the video tag.
+            </video>
+        </div>
+
+        <div class="poster-section">
+            <!-- നിങ്ങളുടെ പോസ്റ്റർ ഇമേജ് അതേ ഫോൾഡറിൽ poster.jpg എന്ന പേരിൽ സേവ് ചെയ്യുക -->
+            <img src="poster.jpg" alt="MAKMiD Beauty Store Perinthalmanna Grand Inauguration">
+        </div>
+
+        <div class="content-section">
+            <div class="guest-banner">
+                <h2>✨ Inauguration by Bhavana (Film Actress)</h2>
+                <p><strong>📍 Location:</strong> Perinthalmanna, Kerala</p>
+                <p><strong>📅 Date:</strong> December 19, 2026</p>
+                <p><strong>⏰ Time:</strong> 11:30 AM onwards</p>
+            </div>
+
+            <div class="countdown-title">Grand Opening Countdown</div>
+            <div class="countdown" id="countdown">
+                <div class="time-box"><span id="days">00</span><small>Days</small></div>
+                <div class="time-box"><span id="hours">00</span><small>Hours</small></div>
+                <div class="time-box"><span id="minutes">00</span><small>Minutes</small></div>
+                <div class="time-box"><span id="seconds">00</span><small>Seconds</small></div>
+            </div>
+
+            <div class="btn-group">
+                <!-- താഴെയുള്ള 910000000000 എന്നതിന് പകരം നിങ്ങളുടെ WhatsApp നമ്പർ നൽകുക -->
+                <a href="https://wa.me/910000000000?text=Hi%20MAKMiD%20Beauty%20Store!%20Excited%20for%20the%20Perinthalmanna%20Grand%20Inauguration%20on%20December%2019!" class="btn btn-primary" target="_blank">
+                    WhatsApp RSVP / Enquiry
+                </a>
+                <!-- ആവശ്യമെങ്കിൽ Google Maps ലിങ്ക് ഇവിടെ ചേർക്കാം -->
+                <a href="https://maps.google.com/?q=Perinthalmanna+Kerala" class="btn btn-secondary" target="_blank">
+                    View Location
+                </a>
+            </div>
+        </div>
+
+        <div class="footer">
+            © 2026 MAKMiD Beauty Store • Perinthalmanna Grand Inauguration
+        </div>
+    </div>
+
+    <script>
+        const targetDate = new Date("December 19, 2026 11:30:00").getTime();
+
+        function updateCountdown() {
+            const now = new Date().getTime();
+            const distance = targetDate - now;
+
+            if (distance <= 0) {
+                document.getElementById("days").innerText = "00";
+                document.getElementById("hours").innerText = "00";
+                document.getElementById("minutes").innerText = "00";
+                document.getElementById("seconds").innerText = "00";
+                return;
+            }
+
+            const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+            const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+            const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+            const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+            document.getElementById("days").innerText = String(days).padStart(2, "0");
+            document.getElementById("hours").innerText = String(hours).padStart(2, "0");
+            document.getElementById("minutes").innerText = String(minutes).padStart(2, "0");
+            document.getElementById("seconds").innerText = String(seconds).padStart(2, "0");
+        }
+
+        updateCountdown();
+        setInterval(updateCountdown, 1000);
+    </script>
+
+</body>
+</html>
